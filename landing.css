@@ -276,3 +276,29 @@ em{font-style:italic}
 /* dois vídeos da proveniência */
 .alma-video-acoes{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
 .alma-video-acoes .alma-video{margin-top:0}
+
+/* ---- perguntas frequentes ---- */
+.secao-faq{max-width:52rem;margin:0 auto}
+.faq-titulo{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,3rem);margin:.4rem 0 2.2rem}
+.faq-lista details{border-top:1px solid rgba(240,234,224,.15);padding:1.1rem 0}
+.faq-lista details:last-child{border-bottom:1px solid rgba(240,234,224,.15)}
+.faq-lista summary{cursor:pointer;list-style:none;font-size:1.05rem;font-weight:400;display:flex;justify-content:space-between;gap:1rem}
+.faq-lista summary::-webkit-details-marker{display:none}
+.faq-lista summary::after{content:"+";color:var(--ambar);font-size:1.3rem;line-height:1}
+.faq-lista details[open] summary::after{content:"−"}
+.faq-lista p{color:var(--marfim-fraco);margin-top:.7rem;max-width:44rem}
+.faq-pendente{background:rgba(232,162,76,.18);color:var(--ambar);padding:0 .3em;border-radius:3px}
+
+/* ---- balão do WhatsApp ---- */
+.wa-float{
+  position:fixed;right:16px;bottom:16px;z-index:30;
+  display:flex;align-items:center;gap:.5rem;
+  background:#25d366;color:#fff;text-decoration:none;
+  font-family:var(--sans);font-weight:600;font-size:.9rem;
+  padding:.7rem 1.1rem .7rem .85rem;border-radius:2rem;
+  box-shadow:0 8px 22px rgba(0,0,0,.4);
+}
+.wa-float svg{width:24px;height:24px;flex:none}
+.wa-float:hover,.wa-float:focus-visible{background:#1ebe5b}
+@media (max-width:520px){.wa-float{padding:.75rem}.wa-float span{display:none}}
+.rodape{padding-bottom:5.5rem}
